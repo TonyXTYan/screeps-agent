@@ -1,5 +1,9 @@
 {
+  "name": "screeps-agent",
+  "private": true,
   "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "typecheck": "tsc --noEmit --skipLibCheck",
     "build": "rollup -c rollup.config.mjs",
     "push": "npx grunt screeps",
     "deploy": "npm run build && npm run push",
